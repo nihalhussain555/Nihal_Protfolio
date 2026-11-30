@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:16:18.066205+00:00",
+  "updatedAt": "2026-11-30T23:31:11.025431+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,34 +39,34 @@
     }
   },
   "codolio": {
-    "totalProblems": 2456,
+    "totalProblems": 2458,
     "cScore": 799,
-    "globalRank": 1064
+    "globalRank": 1059
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 951,
-        "easySolved": 391,
-        "mediumSolved": 530,
+        "totalSolved": 953,
+        "easySolved": 392,
+        "mediumSolved": 531,
         "hardSolved": 30,
-        "rank": 42593,
+        "rank": 42621,
         "rating": 1882,
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 951,
+        "totalSolved": 953,
         "rating": 1882,
         "maxRating": 1923,
         "rank": 46018
       },
       "final": {
-        "totalSolved": 951,
+        "totalSolved": 953,
         "rating": 1882,
         "maxRating": 1923,
-        "rank": 42593,
-        "easySolved": 391,
-        "mediumSolved": 530,
+        "rank": 42621,
+        "easySolved": 392,
+        "mediumSolved": 531,
         "hardSolved": 30
       }
     },
@@ -74,8 +74,8 @@
       "direct": {
         "totalSolved": 1046,
         "maxRating": 1610,
-        "rating": 1544,
-        "rank": 20205
+        "rating": 240,
+        "rank": 156035
       },
       "codolio": {
         "totalSolved": 1046,
@@ -84,9 +84,9 @@
       },
       "final": {
         "totalSolved": 1046,
-        "rating": 1544,
+        "rating": 240,
         "maxRating": 1610,
-        "rank": 20205
+        "rank": 156035
       }
     },
     "codeforces": {
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237056,
+        "rank": 237066,
         "totalSolved": 129,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 129,
-        "rank": 237056,
+        "rank": 237066,
         "badgesEarned": 5,
         "certifications": 3
       }
