@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:31:11.025431+00:00",
+  "updatedAt": "2026-12-01T14:28:49.660322+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,9 +39,9 @@
     }
   },
   "codolio": {
-    "totalProblems": 2458,
+    "totalProblems": 2459,
     "cScore": 799,
-    "globalRank": 1059
+    "globalRank": 1056
   },
   "platforms": {
     "leetcode": {
@@ -50,7 +50,7 @@
         "easySolved": 392,
         "mediumSolved": 531,
         "hardSolved": 30,
-        "rank": 42621,
+        "rank": 42378,
         "rating": 1882,
         "maxRating": 1923
       },
@@ -64,7 +64,7 @@
         "totalSolved": 953,
         "rating": 1882,
         "maxRating": 1923,
-        "rank": 42621,
+        "rank": 42378,
         "easySolved": 392,
         "mediumSolved": 531,
         "hardSolved": 30
@@ -79,7 +79,7 @@
       },
       "codolio": {
         "totalSolved": 1046,
-        "rating": 1544,
+        "rating": 240,
         "maxRating": 1610
       },
       "final": {
@@ -94,16 +94,16 @@
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie",
-        "totalSolved": 330
+        "totalSolved": 331
       },
       "codolio": {
-        "totalSolved": 330,
+        "totalSolved": 331,
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie"
       },
       "final": {
-        "totalSolved": 330,
+        "totalSolved": 331,
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie"
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237066,
+        "rank": 237076,
         "totalSolved": 129,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 129,
-        "rank": 237066,
+        "rank": 237076,
         "badgesEarned": 5,
         "certifications": 3
       }
@@ -129,14 +129,14 @@
     "github": {
       "direct": {
         "repositories": 20,
-        "contributions": 457,
+        "contributions": 466,
         "stars": 35,
         "forks": 0
       },
       "codolio": {},
       "final": {
         "repositories": 20,
-        "contributions": 457,
+        "contributions": 466,
         "stars": 35,
         "forks": 0
       }
