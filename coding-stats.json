@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:37:40.765093+00:00",
+  "updatedAt": "2026-12-03T15:37:38.283966+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,54 +39,54 @@
     }
   },
   "codolio": {
-    "totalProblems": 2462,
-    "cScore": 800,
-    "globalRank": 1043
+    "totalProblems": 2472,
+    "cScore": 801,
+    "globalRank": 1002
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 953,
+        "totalSolved": 956,
         "easySolved": 392,
-        "mediumSolved": 531,
-        "hardSolved": 30,
-        "rank": 42398,
+        "mediumSolved": 532,
+        "hardSolved": 32,
+        "rank": 42012,
         "rating": 1882,
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 953,
+        "totalSolved": 956,
         "rating": 1882,
         "maxRating": 1923,
         "rank": 46018
       },
       "final": {
-        "totalSolved": 953,
+        "totalSolved": 956,
         "rating": 1882,
         "maxRating": 1923,
-        "rank": 42398,
+        "rank": 42012,
         "easySolved": 392,
-        "mediumSolved": 531,
-        "hardSolved": 30
+        "mediumSolved": 532,
+        "hardSolved": 32
       }
     },
     "codechef": {
       "direct": {
-        "totalSolved": 1046,
+        "totalSolved": 1049,
         "maxRating": 1610,
-        "rating": 1557,
-        "rank": 19457
+        "rating": 1544,
+        "rank": 20927
       },
       "codolio": {
-        "totalSolved": 1046,
-        "rating": 1557,
+        "totalSolved": 1049,
+        "rating": 1544,
         "maxRating": 1610
       },
       "final": {
-        "totalSolved": 1046,
-        "rating": 1557,
+        "totalSolved": 1049,
+        "rating": 1544,
         "maxRating": 1610,
-        "rank": 19457
+        "rank": 20927
       }
     },
     "codeforces": {
@@ -111,28 +111,34 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237087,
-        "totalSolved": 132,
+        "rank": 237108,
+        "totalSolved": 136,
         "badgesEarned": 5,
         "certifications": 3
       },
       "codolio": {
-        "totalSolved": 130
+        "totalSolved": 135
       },
       "final": {
-        "totalSolved": 132,
-        "rank": 237087,
+        "totalSolved": 136,
+        "rank": 237108,
         "badgesEarned": 5,
         "certifications": 3
       }
     },
     "github": {
       "direct": {
-        "contributions": 471
+        "repositories": 20,
+        "contributions": 479,
+        "stars": 35,
+        "forks": 0
       },
       "codolio": {},
       "final": {
-        "contributions": 471
+        "repositories": 20,
+        "contributions": 479,
+        "stars": 35,
+        "forks": 0
       }
     }
   }
