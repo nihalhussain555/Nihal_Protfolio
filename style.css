@@ -3013,6 +3013,60 @@ footer {
 
 
 /* =========================================================
+   GAME TOGGLE (reuses .ai-toggle for size / position / style)
+   Sizing is em-based so the 62px -> 56px mobile rule and its
+   21px -> 19px font-size change carry the icon with it.
+========================================================= */
+
+.game-toggle {
+    text-decoration: none;
+}
+
+.game-toggle-icon {
+    width: 1em;
+    height: 1em;
+    display: block;
+}
+
+.game-toggle:hover .game-toggle-icon {
+    animation: gamepadWiggle .55s ease;
+}
+
+/* Touch devices have no hover, so give the tap its own feedback. */
+.game-toggle:active {
+    transform: scale(.94);
+}
+
+.game-toggle:focus-visible {
+    outline: 2px solid rgba(139,92,246,.85);
+    outline-offset: 4px;
+}
+
+@keyframes gamepadWiggle {
+
+    0% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    25% {
+        transform: rotate(-13deg) scale(1.14);
+    }
+
+    50% {
+        transform: rotate(13deg) scale(1.14);
+    }
+
+    75% {
+        transform: rotate(-6deg) scale(1.06);
+    }
+
+    100% {
+        transform: rotate(0deg) scale(1);
+    }
+}
+
+
+/* =========================================================
    PULSE
 ========================================================= */
 
@@ -3722,7 +3776,8 @@ body.light .ai-message-content {
 @media (prefers-reduced-motion: reduce) {
 
     .ai-pulse,
-    .ai-typing span {
+    .ai-typing span,
+    .game-toggle-icon {
 
         animation: none !important;
     }
