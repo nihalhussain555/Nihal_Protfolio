@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:24:07.329393+00:00",
+  "updatedAt": "2026-12-09T13:18:02.149780+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,35 +39,35 @@
     }
   },
   "codolio": {
-    "totalProblems": 2490,
+    "totalProblems": 2497,
     "cScore": 802,
-    "globalRank": 968
+    "globalRank": 954
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 965,
+        "totalSolved": 969,
         "easySolved": 395,
-        "mediumSolved": 538,
-        "hardSolved": 32,
-        "rank": 41024,
+        "mediumSolved": 541,
+        "hardSolved": 33,
+        "rank": 40639,
         "rating": 1902,
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 964,
+        "totalSolved": 965,
         "rating": 1902,
         "maxRating": 1923,
         "rank": 40632
       },
       "final": {
-        "totalSolved": 965,
+        "totalSolved": 969,
         "rating": 1902,
         "maxRating": 1923,
-        "rank": 41024,
+        "rank": 40639,
         "easySolved": 395,
-        "mediumSolved": 538,
-        "hardSolved": 32
+        "mediumSolved": 541,
+        "hardSolved": 33
       }
     },
     "codechef": {
@@ -111,17 +111,17 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237224,
-        "totalSolved": 141,
+        "rank": 237232,
+        "totalSolved": 144,
         "badgesEarned": 5,
         "certifications": 3
       },
       "codolio": {
-        "totalSolved": 140
+        "totalSolved": 143
       },
       "final": {
-        "totalSolved": 141,
-        "rank": 237224,
+        "totalSolved": 144,
+        "rank": 237232,
         "badgesEarned": 5,
         "certifications": 3
       }
@@ -129,14 +129,14 @@
     "github": {
       "direct": {
         "repositories": 21,
-        "contributions": 503,
+        "contributions": 512,
         "stars": 35,
         "forks": 0
       },
       "codolio": {},
       "final": {
         "repositories": 21,
-        "contributions": 503,
+        "contributions": 512,
         "stars": 35,
         "forks": 0
       }
