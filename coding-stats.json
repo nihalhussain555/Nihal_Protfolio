@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:00:15.966188+00:00",
+  "updatedAt": "2026-12-11T10:30:50.682243+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,40 +39,40 @@
     }
   },
   "codolio": {
-    "totalProblems": 2502,
-    "cScore": 803,
-    "globalRank": 935
+    "totalProblems": 2506,
+    "cScore": 804,
+    "globalRank": 916
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 970,
+        "totalSolved": 972,
         "easySolved": 395,
-        "mediumSolved": 542,
+        "mediumSolved": 544,
         "hardSolved": 33,
         "rank": 40413,
-        "rating": 1902,
+        "rating": 1861,
         "maxRating": 1923
       },
       "codolio": {
         "totalSolved": 970,
-        "rating": 1902,
+        "rating": 1861,
         "maxRating": 1923,
-        "rank": 40632
+        "rank": 53564
       },
       "final": {
-        "totalSolved": 970,
-        "rating": 1902,
+        "totalSolved": 972,
+        "rating": 1861,
         "maxRating": 1923,
         "rank": 40413,
         "easySolved": 395,
-        "mediumSolved": 542,
+        "mediumSolved": 544,
         "hardSolved": 33
       }
     },
     "codechef": {
       "direct": {
-        "totalSolved": 1054,
+        "totalSolved": 1055,
         "maxRating": 1610,
         "rating": 1550,
         "rank": 19814
@@ -83,7 +83,7 @@
         "maxRating": 1610
       },
       "final": {
-        "totalSolved": 1054,
+        "totalSolved": 1055,
         "rating": 1550,
         "maxRating": 1610,
         "rank": 19814
@@ -111,8 +111,8 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237280,
-        "totalSolved": 144,
+        "rank": 237286,
+        "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
       },
@@ -120,8 +120,8 @@
         "totalSolved": 143
       },
       "final": {
-        "totalSolved": 144,
-        "rank": 237280,
+        "totalSolved": 145,
+        "rank": 237286,
         "badgesEarned": 5,
         "certifications": 3
       }
@@ -129,14 +129,14 @@
     "github": {
       "direct": {
         "repositories": 22,
-        "contributions": 524,
+        "contributions": 531,
         "stars": 35,
         "forks": 0
       },
       "codolio": {},
       "final": {
         "repositories": 22,
-        "contributions": 524,
+        "contributions": 531,
         "stars": 35,
         "forks": 0
       }
