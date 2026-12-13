@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:06:13.056927+00:00",
+  "updatedAt": "2026-12-13T23:59:46.841203+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -41,7 +41,7 @@
   "codolio": {
     "totalProblems": 2513,
     "cScore": 805,
-    "globalRank": 887
+    "globalRank": 890
   },
   "platforms": {
     "leetcode": {
@@ -50,7 +50,7 @@
         "easySolved": 397,
         "mediumSolved": 548,
         "hardSolved": 34,
-        "rank": 40225,
+        "rank": 39337,
         "rating": 1861,
         "maxRating": 1923
       },
@@ -64,7 +64,7 @@
         "totalSolved": 979,
         "rating": 1861,
         "maxRating": 1923,
-        "rank": 40225,
+        "rank": 39337,
         "easySolved": 397,
         "mediumSolved": 548,
         "hardSolved": 34
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237336,
+        "rank": 237359,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237336,
+        "rank": 237359,
         "badgesEarned": 5,
         "certifications": 3
       }
