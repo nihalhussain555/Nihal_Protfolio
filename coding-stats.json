@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:50:15.589588+00:00",
+  "updatedAt": "2026-12-15T11:11:08.636397+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,34 +39,34 @@
     }
   },
   "codolio": {
-    "totalProblems": 2514,
+    "totalProblems": 2516,
     "cScore": 805,
-    "globalRank": 880
+    "globalRank": 881
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 980,
-        "easySolved": 398,
-        "mediumSolved": 548,
+        "totalSolved": 982,
+        "easySolved": 399,
+        "mediumSolved": 549,
         "hardSolved": 34,
-        "rank": 39242,
+        "rank": 38993,
         "rating": 1861,
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 980,
+        "totalSolved": 982,
         "rating": 1861,
         "maxRating": 1923,
         "rank": 53564
       },
       "final": {
-        "totalSolved": 980,
+        "totalSolved": 982,
         "rating": 1861,
         "maxRating": 1923,
-        "rank": 39242,
-        "easySolved": 398,
-        "mediumSolved": 548,
+        "rank": 38993,
+        "easySolved": 399,
+        "mediumSolved": 549,
         "hardSolved": 34
       }
     },
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237371,
+        "rank": 237386,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237371,
+        "rank": 237386,
         "badgesEarned": 5,
         "certifications": 3
       }
@@ -129,14 +129,14 @@
     "github": {
       "direct": {
         "repositories": 22,
-        "contributions": 538,
+        "contributions": 540,
         "stars": 35,
         "forks": 0
       },
       "codolio": {},
       "final": {
         "repositories": 22,
-        "contributions": 538,
+        "contributions": 540,
         "stars": 35,
         "forks": 0
       }
