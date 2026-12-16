@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:09:07.600077+00:00",
+  "updatedAt": "2026-12-16T16:13:47.998016+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,54 +39,54 @@
     }
   },
   "codolio": {
-    "totalProblems": 2518,
-    "cScore": 805,
-    "globalRank": 878
+    "totalProblems": 2525,
+    "cScore": 806,
+    "globalRank": 876
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 984,
+        "totalSolved": 986,
         "easySolved": 400,
-        "mediumSolved": 550,
+        "mediumSolved": 552,
         "hardSolved": 34,
-        "rank": 38993,
+        "rank": 38577,
         "rating": 1861,
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 982,
+        "totalSolved": 986,
         "rating": 1861,
         "maxRating": 1923,
         "rank": 53564
       },
       "final": {
-        "totalSolved": 984,
+        "totalSolved": 986,
         "rating": 1861,
         "maxRating": 1923,
-        "rank": 38993,
+        "rank": 38577,
         "easySolved": 400,
-        "mediumSolved": 550,
+        "mediumSolved": 552,
         "hardSolved": 34
       }
     },
     "codechef": {
       "direct": {
-        "totalSolved": 1055,
+        "totalSolved": 1058,
         "maxRating": 1610,
-        "rating": 1550,
-        "rank": 19814
+        "rating": 1563,
+        "rank": 18338
       },
       "codolio": {
-        "totalSolved": 1055,
-        "rating": 1550,
+        "totalSolved": 1058,
+        "rating": 1563,
         "maxRating": 1610
       },
       "final": {
-        "totalSolved": 1055,
-        "rating": 1550,
+        "totalSolved": 1058,
+        "rating": 1563,
         "maxRating": 1610,
-        "rank": 19814
+        "rank": 18338
       }
     },
     "codeforces": {
@@ -94,16 +94,16 @@
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie",
-        "totalSolved": 334
+        "totalSolved": 336
       },
       "codolio": {
-        "totalSolved": 334,
+        "totalSolved": 335,
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie"
       },
       "final": {
-        "totalSolved": 334,
+        "totalSolved": 336,
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie"
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237404,
+        "rank": 237418,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237404,
+        "rank": 237418,
         "badgesEarned": 5,
         "certifications": 3
       }
@@ -129,14 +129,14 @@
     "github": {
       "direct": {
         "repositories": 22,
-        "contributions": 540,
+        "contributions": 542,
         "stars": 35,
         "forks": 0
       },
       "codolio": {},
       "final": {
         "repositories": 22,
-        "contributions": 540,
+        "contributions": 542,
         "stars": 35,
         "forks": 0
       }
