@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:31:11.400966+00:00",
+  "updatedAt": "2026-12-23T21:05:00.276921+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -41,7 +41,7 @@
   "codolio": {
     "totalProblems": 2560,
     "cScore": 807,
-    "globalRank": 859
+    "globalRank": 854
   },
   "platforms": {
     "leetcode": {
@@ -55,7 +55,7 @@
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 1009,
+        "totalSolved": 1010,
         "rating": 1875,
         "maxRating": 1923,
         "rank": 48601
@@ -74,19 +74,19 @@
       "direct": {
         "totalSolved": 1062,
         "maxRating": 1610,
-        "rating": 1543,
-        "rank": 20035
+        "rating": 1562,
+        "rank": 18527
       },
       "codolio": {
-        "totalSolved": 1058,
-        "rating": 1557,
+        "totalSolved": 1062,
+        "rating": 1543,
         "maxRating": 1610
       },
       "final": {
         "totalSolved": 1062,
-        "rating": 1543,
+        "rating": 1562,
         "maxRating": 1610,
-        "rank": 20035
+        "rank": 18527
       }
     },
     "codeforces": {
@@ -97,7 +97,7 @@
         "totalSolved": 343
       },
       "codolio": {
-        "totalSolved": 343,
+        "totalSolved": 17,
         "rating": 1050,
         "maxRating": 1071,
         "rank": "newbie"
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237588,
+        "rank": 237591,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237588,
+        "rank": 237591,
         "badgesEarned": 5,
         "certifications": 3
       }
@@ -129,14 +129,14 @@
     "github": {
       "direct": {
         "repositories": 22,
-        "contributions": 558,
+        "contributions": 559,
         "stars": 35,
         "forks": 0
       },
       "codolio": {},
       "final": {
         "repositories": 22,
-        "contributions": 558,
+        "contributions": 559,
         "stars": 35,
         "forks": 0
       }
