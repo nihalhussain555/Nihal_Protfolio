@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:35:43.310597+00:00",
+  "updatedAt": "2026-12-29T02:10:24.574808+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237662,
+        "rank": 237668,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,24 +121,18 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237662,
+        "rank": 237668,
         "badgesEarned": 5,
         "certifications": 3
       }
     },
     "github": {
       "direct": {
-        "repositories": 23,
-        "contributions": 572,
-        "stars": 35,
-        "forks": 0
+        "contributions": 572
       },
       "codolio": {},
       "final": {
-        "repositories": 23,
-        "contributions": 572,
-        "stars": 35,
-        "forks": 0
+        "contributions": 572
       }
     }
   }
