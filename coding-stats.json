@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:42:41.984151+00:00",
+  "updatedAt": "2026-12-31T15:59:30.070253+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -39,33 +39,33 @@
     }
   },
   "codolio": {
-    "totalProblems": 2574,
+    "totalProblems": 2575,
     "cScore": 808,
-    "globalRank": 855
+    "globalRank": 860
   },
   "platforms": {
     "leetcode": {
       "direct": {
-        "totalSolved": 1021,
-        "easySolved": 417,
+        "totalSolved": 1022,
+        "easySolved": 418,
         "mediumSolved": 568,
         "hardSolved": 36,
-        "rank": 34927,
+        "rank": 34824,
         "rating": 1887,
         "maxRating": 1923
       },
       "codolio": {
-        "totalSolved": 1020,
+        "totalSolved": 1022,
         "rating": 1887,
         "maxRating": 1923,
         "rank": 45050
       },
       "final": {
-        "totalSolved": 1021,
+        "totalSolved": 1022,
         "rating": 1887,
         "maxRating": 1923,
-        "rank": 34927,
-        "easySolved": 417,
+        "rank": 34824,
+        "easySolved": 418,
         "mediumSolved": 568,
         "hardSolved": 36
       }
@@ -74,19 +74,19 @@
       "direct": {
         "totalSolved": 1065,
         "maxRating": 1610,
-        "rating": 1547,
-        "rank": 19847
+        "rating": 1544,
+        "rank": 19303
       },
       "codolio": {
-        "totalSolved": 1063,
-        "rating": 1583,
+        "totalSolved": 1065,
+        "rating": 1544,
         "maxRating": 1610
       },
       "final": {
         "totalSolved": 1065,
-        "rating": 1547,
+        "rating": 1544,
         "maxRating": 1610,
-        "rank": 19847
+        "rank": 19303
       }
     },
     "codeforces": {
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237699,
+        "rank": 237708,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237699,
+        "rank": 237708,
         "badgesEarned": 5,
         "certifications": 3
       }
