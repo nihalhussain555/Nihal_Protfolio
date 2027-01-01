@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:28:25.840853+00:00",
+  "updatedAt": "2027-01-01T10:06:06.767477+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -74,8 +74,8 @@
       "direct": {
         "totalSolved": 1065,
         "maxRating": 1610,
-        "rating": 1550,
-        "rank": 19814
+        "rating": 1583,
+        "rank": 16420
       },
       "codolio": {
         "totalSolved": 1065,
@@ -84,9 +84,9 @@
       },
       "final": {
         "totalSolved": 1065,
-        "rating": 1550,
+        "rating": 1583,
         "maxRating": 1610,
-        "rank": 19814
+        "rank": 16420
       }
     },
     "codeforces": {
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237712,
+        "rank": 237722,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,18 +121,24 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237712,
+        "rank": 237722,
         "badgesEarned": 5,
         "certifications": 3
       }
     },
     "github": {
       "direct": {
-        "contributions": 574
+        "repositories": 24,
+        "contributions": 574,
+        "stars": 35,
+        "forks": 0
       },
       "codolio": {},
       "final": {
-        "contributions": 574
+        "repositories": 24,
+        "contributions": 574,
+        "stars": 35,
+        "forks": 0
       }
     }
   }
