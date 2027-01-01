@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:25:11.633242+00:00",
+  "updatedAt": "2027-01-01T23:57:33.001315+00:00",
   "sourceStatus": {
     "codolio": {
       "public": {
@@ -41,7 +41,7 @@
   "codolio": {
     "totalProblems": 2576,
     "cScore": 808,
-    "globalRank": 859
+    "globalRank": 860
   },
   "platforms": {
     "leetcode": {
@@ -51,7 +51,7 @@
         "mediumSolved": 568,
         "hardSolved": 36,
         "rank": 34731,
-        "rating": 1887,
+        "rating": 1866,
         "maxRating": 1923
       },
       "codolio": {
@@ -62,7 +62,7 @@
       },
       "final": {
         "totalSolved": 1023,
-        "rating": 1887,
+        "rating": 1866,
         "maxRating": 1923,
         "rank": 34731,
         "easySolved": 419,
@@ -74,8 +74,8 @@
       "direct": {
         "totalSolved": 1065,
         "maxRating": 1610,
-        "rating": 1536,
-        "rank": 20802
+        "rating": 1547,
+        "rank": 19847
       },
       "codolio": {
         "totalSolved": 1065,
@@ -84,9 +84,9 @@
       },
       "final": {
         "totalSolved": 1065,
-        "rating": 1536,
+        "rating": 1547,
         "maxRating": 1610,
-        "rank": 20802
+        "rank": 19847
       }
     },
     "codeforces": {
@@ -111,7 +111,7 @@
     },
     "hackerrank": {
       "direct": {
-        "rank": 237727,
+        "rank": 237729,
         "totalSolved": 145,
         "badgesEarned": 5,
         "certifications": 3
@@ -121,7 +121,7 @@
       },
       "final": {
         "totalSolved": 145,
-        "rank": 237727,
+        "rank": 237729,
         "badgesEarned": 5,
         "certifications": 3
       }
